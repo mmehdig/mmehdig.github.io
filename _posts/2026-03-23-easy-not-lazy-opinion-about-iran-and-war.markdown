@@ -23,7 +23,8 @@ Perhaps Iran is already in a civil war. Iranians are not uniform in their though
     (1) There are two sides pro-IR and anti-IR groups. 
     (2) They inflict violence on each other in various forms (killing protesters, helping Israel and the US assassinate political leaders).
 In other words, the state no longer has a monopoly on lethal force. 
-Both the US and Israel have their own objectives for this military campaign.
+
+The US and Israel have their own objectives for this military campaign.
 This war has also been framed as help for people inside the country who wanted this kind of fight. So, there is a group of Iranians that uses the opportunity to hurt another group of Iranians. Both represent a sizable population of Iranians who slowly go down the path of calling the other side terrorists. This is what I call a civil war.
 Many of us will not mourn IR leaders. I still object to killing them. I definitely never wished for a war in any shape or form.
 The problem is that currently it is hard to see the end of this dark tunnel.
@@ -37,8 +38,7 @@ Between those poles sits a potential moral dilemma: resisting a regime that does
 As someone living in Sweden, I am not in a position to advocate a specific type of resistance. I can only give my own opinion: the war, as it unfolded, was one of the worst things that could happen to civil society. Regardless of the outcome, we will have a deeply divided country. 
 
 So back to my first point:
-We need a bit more Dudeism. 
-This is not easy, and it is not laziness. 
+We need a bit more Dudeism. This is not a lazy opinion. 
 The dude's approach in the movie did not save Donnie's life. When nihilists attacked them, he died from a heart attack.
 
 
