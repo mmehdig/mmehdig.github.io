@@ -16,10 +16,10 @@ It is easy to be anti-war Iranian. Not out of laziness or love for IR. Knowing t
 
 When the good guys occupied Iran in two world wars, two rounds of famine took the lives of Iranians at a rate comparable to the Holocaust (simply put, millions died). 
 Because a failed state in Iran didn't turn into a harmless weak state, the supply chain was disrupted in favor of the safety and security of a few, causing two periods of famine after each occupation. 
-The last Shah of Iran referred to these events as "occupied twice in good faith" but "there won't be three unless over our dead bodies"[^shah].
+The last Shah of Iran referred to these events as two occupations in "good faith" which "there won't be three" unless "over our dead bodies"[^shah].
 The aftermath of both wars had long-lasting effects because these events coincided with fights for democracy, the growing oil industry, the Cold War, and communism, etc., etc. Going through the 1953 coup, the Shah of Iran could not revive democracy because of all these complex intertwined issues, which eventually ended with 1979 Islamic Revolution, immediately 1980s long war with Iraq under Saddam. This last war also had its long-lasting effects but its effect got blended in the revolution itself.
 
-Perhaps Iran is already in a civil war. Iranians are not uniform in their thoughts on many issues, so it is not surprising that there are respectable, contradicting opinions about important matters. Anyhow, while keeping Dudeism mindset, I'd like explain why I think the current situation is like a civil war:
+Perhaps Iran is already in a civil war. Iranians are not uniform in their thoughts on many issues, so it is not surprising that there are respectable, contradicting opinions about important matters. Anyhow, while keeping Dudeism mindset, I would like to explain why I think the current situation is like a civil war:
     (1) There are two sides pro-IR and anti-IR groups. 
     (2) They inflict violence on each other in various forms (killing protesters, helping Israel and the US assassinate political leaders).
 In other words, the state no longer has a monopoly on lethal force. 
@@ -30,8 +30,16 @@ The problem is that currently it is hard to see the end of this dark tunnel.
 Luckily, I believe most Iranians are not involved in this civil war, and they can live in peace once the war is over. 
 Unfortunately, it is enough to have 5% fighting another 5%[^maleki] to have a civil war with a lot of bystander casualties.
 
+My view has strong pushback from both sides of this civil war.
+One side is going to point out that the massacre of protesters in January 2026[^ohchr] leaves no room for tolerating IR: if you care about justice, you have to fight the dictatorship, not counsel calm.
+The other side will mark my view as treasonous, even the last Shah, backed by the US, would have resisted this war to his teeth.
+Between those poles sits a potential moral dilemma: resisting a regime that does this to its people, supporting a war that not only takes more lives, but also adds more mess to an already messy situation.
+As someone living in Sweden, I am not in a position to advocate a specific type of resistance. I can only give my own opinion: the war, as it unfolded, was one of the worst things that could happen to civil society. Regardless of the outcome, we will have a deeply divided country. 
+
 So back to my first point:
-We need a bit more Dudeism. This is not easy, and it is not laziness. Relax a bit, try not to add more drama to the already messy situation. 
+We need a bit more Dudeism. 
+This is not easy, and it is not laziness. 
+The dude's approach in the movie did not save Donnie's life. When nihilists attacked them, he died from a heart attack.
 
 
 ### Footnotes
@@ -41,3 +49,5 @@ We need a bit more Dudeism. This is not easy, and it is not laziness. Relax a bi
 [^shah]: [Speech of Mohammad Reza Shah Pahlavi, January 23, 1973](https://nezamat.ir/%D8%B3%D8%AE%D9%86%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%87-%D9%BE%D9%87%D9%84%D9%88%DB%8C-%D8%AF%D8%B1-%DB%B3-%D8%A8%D9%87%D9%85%D9%86-%DB%B1%DB%B3%DB%B5%DB%B1-%D8%A8/) (Persian transcript, nezamat.ir).
 
 [^maleki]: [Ammar Maleki on X](https://x.com/AmmarMaleki/status/2027067693505950167?s=20).
+
+[^ohchr]: Office of the United Nations High Commissioner for Human Rights, advance version of the report to the Human Rights Council (session 61), documenting the situation including events in January 2026: [A/HRC/61/59 (advance unedited version, PDF)](https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session61/advance-version/a-hrc-61-59-auv.pdf).
